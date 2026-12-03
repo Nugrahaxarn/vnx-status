@@ -1,60 +1,60 @@
 {
-  "generatedAt": "2026-12-02T08:48:43.495Z",
+  "generatedAt": "2026-12-03T10:43:43.262Z",
   "items": [
     {
       "key": "instagram",
       "nama": "Instagram",
       "status": "normal",
-      "responseMs": 482,
+      "responseMs": 350,
       "note": "HTTP 200"
     },
     {
       "key": "tiktok",
       "nama": "TikTok",
       "status": "normal",
-      "responseMs": 493,
+      "responseMs": 499,
       "note": "HTTP 200"
     },
     {
       "key": "facebook",
       "nama": "Facebook",
       "status": "normal",
-      "responseMs": 293,
+      "responseMs": 197,
       "note": "HTTP 200"
     },
     {
       "key": "youtube",
       "nama": "YouTube",
-      "status": "perbaikan",
-      "responseMs": 528,
-      "note": "Gagal diakses (fetch failed)"
+      "status": "normal",
+      "responseMs": 179,
+      "note": "HTTP 200"
     },
     {
       "key": "twitter_x",
       "nama": "Twitter / X",
       "status": "normal",
-      "responseMs": 91,
+      "responseMs": 193,
       "note": "HTTP 200"
     },
     {
       "key": "telegram",
       "nama": "Telegram",
       "status": "normal",
-      "responseMs": 458,
+      "responseMs": 420,
       "note": "HTTP 200"
     },
     {
       "key": "whatsapp",
       "nama": "WhatsApp",
       "status": "normal",
-      "responseMs": 320,
+      "responseMs": 239,
       "note": "HTTP 200"
     },
     {
       "key": "threads",
       "nama": "Threads",
       "status": "normal",
-      "responseMs": 781,
+      "responseMs": 454,
       "note": "HTTP 200"
     },
     {
