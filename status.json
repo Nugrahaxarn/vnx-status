@@ -1,61 +1,61 @@
 {
-  "generatedAt": "2026-12-13T10:13:16.740Z",
+  "generatedAt": "2026-12-14T01:56:16.450Z",
   "items": [
     {
       "key": "instagram",
       "nama": "Instagram",
       "status": "normal",
-      "responseMs": 203,
-      "note": "HTTP 200"
+      "responseMs": 233,
+      "note": "HTTP 429"
     },
     {
       "key": "tiktok",
       "nama": "TikTok",
       "status": "normal",
-      "responseMs": 446,
+      "responseMs": 1204,
       "note": "HTTP 200"
     },
     {
       "key": "facebook",
       "nama": "Facebook",
       "status": "normal",
-      "responseMs": 237,
+      "responseMs": 100,
       "note": "HTTP 200"
     },
     {
       "key": "youtube",
       "nama": "YouTube",
       "status": "normal",
-      "responseMs": 85,
+      "responseMs": 195,
       "note": "HTTP 200"
     },
     {
       "key": "twitter_x",
       "nama": "Twitter / X",
       "status": "normal",
-      "responseMs": 123,
+      "responseMs": 78,
       "note": "HTTP 200"
     },
     {
       "key": "telegram",
       "nama": "Telegram",
       "status": "normal",
-      "responseMs": 306,
+      "responseMs": 510,
       "note": "HTTP 200"
     },
     {
       "key": "whatsapp",
       "nama": "WhatsApp",
       "status": "normal",
-      "responseMs": 181,
+      "responseMs": 253,
       "note": "HTTP 200"
     },
     {
       "key": "threads",
       "nama": "Threads",
       "status": "normal",
-      "responseMs": 532,
-      "note": "HTTP 200"
+      "responseMs": 171,
+      "note": "HTTP 429"
     },
     {
       "key": "payment",
